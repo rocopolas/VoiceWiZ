@@ -1,0 +1,6 @@
+SpeechRecognition
+pyaudio
+pywizlight
+ollama
+python-dotenv
+PyYAML

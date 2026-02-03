@@ -1,0 +1,8 @@
+wiz_lights:
+  luz_esquina: "192.168.0.121"
+  luz_solitaria: "192.168.0.63"
+  luz_cama: "192.168.0.115"
+
+settings:
+  model_name: "ollama-localbot2:latest"
+  wake_word: "casper"
